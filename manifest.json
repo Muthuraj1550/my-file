@@ -87,6 +87,19 @@
   ],
   "files": [
     {
+      "id": "761b7859-0d8b-4158-ab75-8918a2dbe970",
+      "project_id": "e7dd7338-c1ac-4e7f-b516-556919a0d0ce",
+      "file_group_id": "64728f5c-aec8-4222-8ae7-fa084c2c1119",
+      "title": "FILE ACCOUNT SITE",
+      "description": null,
+      "version": 1,
+      "path": "files/e7dd7338-c1ac-4e7f-b516-556919a0d0ce/64728f5c-aec8-4222-8ae7-fa084c2c1119/v1-money-tracker-v10-full__1_.zip",
+      "original_name": "money-tracker-v10-full (1).zip",
+      "mime_type": "application/x-zip-compressed",
+      "size_bytes": 45284,
+      "created_at": "2026-12-28T11:34:56.079Z"
+    },
+    {
       "id": "5836802e-0a70-4854-8d9b-a02e0f4f362f",
       "project_id": "ffb15da4-44fa-436e-901a-d6afc98d1048",
       "file_group_id": "e22ef072-e89d-483f-8ab5-effb3a693b51",
